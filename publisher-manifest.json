@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "0e8f8d3f018c2beff710e661",
+  "owner": "hvkyfxhtd",
+  "repo": "page-859e394e4f533a5a21de7e41",
+  "title": "GPT中转",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "859e394e4f533a5a21de7e41",
+      "a": "GPT中转",
+      "b": "",
+      "entity": "GPT中转",
+      "brand": "GPT中转",
+      "separator": "",
+      "path": "index.html",
+      "hash": "1bc753b585f4ab2a4abf1a0bd2f98abbddc62b5f0b3896a3433b11ceef944ceb",
+      "content": {
+        "keyword1": "GPT中转",
+        "keyword2": "",
+        "primary_entity": "GPT中转",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "GPT中转提供优质的高速中转服务，解锁流媒体，加速AI访问。支持多设备，官方客户端下载入口，享受无缝体验。",
+          "AI_DESCRIPTION": "GPT中转提供优质的高速中转服务，解锁流媒体，加速AI访问。支持多设备，官方客户端下载入口，享受无缝体验。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    <style>\n        :root {\n            --warm-white: #f8f4eb;\n            --coral: #ff6b6b;\n            --dark: #2c3e50;\n        }\n        * {\n            margin: 0;\n            padding: 0;\n            box-sizing: border-box;\n        }\n        body {\n            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;\n            background-color: var(--warm-white);\n            color: var(--dark);\n            line-height: 1.7;\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 0 1rem;\n        }\n        header {\n            background: linear-gradient(to right, #f8f4eb, #fff);\n            padding: 2rem 0;\n            text-align: center;\n        }\n        h1 {\n            font-size: 2.8rem;\n            color: var(--coral);\n            margin-bottom: 0.5rem;\n        }\n        h2 {\n            font-size: 1.8rem;\n            margin: 2rem 0 1rem;\n            color: var(--coral);\n        }\n        p {\n            margin-bottom: 1rem;\n        }\n        .plans {\n            display: flex;\n            justify-content: center;\n            gap: 2rem;\n            flex-wrap: wrap;\n            padding: 2rem 0;\n        }\n        .plan-card {\n            background: white;\n            border: 3px solid #e0e0e0;\n            border-radius: 12px;\n            padding: 1.5rem;\n            width: 280px;\n            box-shadow: 0 4px 6px rgba(0,0,0,0.1);\n            text-align: center;\n            transition: all 0.3s ease;\n        }\n        .plan-card.featured {\n            border-color: var(--coral);\n            box-shadow: 0 6px 12px rgba(255, 107, 107, 0.25);\n        }\n        .plan-card h3 {\n            font-size: 1.4rem;\n            margin-bottom: 0.5rem;\n        }\n        .price {\n            color: var(--coral);\n            font-weight: bold;\n            margin-bottom: 1rem;\n            font-size: 1.1rem;\n        }\n        .features-list {\n            list-style: none;\n            text-align: left;\n            padding: 0;\n        }\n        .features-list li {\n            padding: 0.6rem 0;\n            border-bottom: 1px dashed #eee;\n        }\n        button {\n            background: var(--coral);\n            color: white;\n            border: none;\n            padding: 0.75rem 1.5rem;\n            border-radius: 6px;\n            cursor: pointer;\n            margin-top: 1rem;\n            width: 100%;\n        }\n        button:hover {\n            background: #ff4d4d;\n        }\n        a {\n            color: var(--coral);\n            text-decoration: none;\n        }\n        a:hover {\n            text-decoration: underline;\n        }\n        .guide {\n            background: white;\n            padding: 2rem;\n            border-radius: 12px;\n            margin: 2rem 0;\n        }\n        .guide ol {\n            padding-left: 1.2rem;\n        }\n        .guide li {\n            margin-bottom: 1rem;\n        }\n        details {\n            background: white;\n            margin: 1rem 0;\n            padding: 1rem;\n            border-radius: 8px;\n            box-shadow: 0 2px 4px rgba(0,0,0,0.05);\n        }\n        summary {\n            font-weight: 600;\n            color: var(--coral);\n            cursor: pointer;\n            list-style: none;\n        }\n        summary::-webkit-details-marker { display: none; }\n        footer {\n            background-color: #2c3e50;\n            color: white;\n            padding: 2rem;\n            text-align: center;\n            margin-top: 3rem;\n        }\n        .sitemap {\n            margin-top: 1rem;\n            background: rgba(255,255,255,0.1);\n            padding: 1rem;\n            border-radius: 8px;\n        }\n        @media (max-width: 768px) {\n            .plans {\n                flex-direction: column;\n                align-items: center;\n            }\n            h1 {\n                font-size: 2rem;\n            }\n            button {\n                width: 100%;\n            }\n        }\n    </style>\n\n\n    <main>\n        <header>\n            <h1>GPT中转</h1>\n        </header>\n        \n        <section>\n            <h2>品牌介绍</h2>\n            <p>GPT中转是专业的AI中转代理平台，专注于为用户提供高速、安全稳定的GPT访问解决方案。通过先进的节点网络和智能路由技术，我们帮助您轻松突破地域限制，实现GPT等AI工具的无障碍加速使用。</p>\n            <p>无论个人用户还是企业团队，GPT中转都提供稳定可靠的服务支持，保障您的在线体验。</p>\n        </section>\n        \n        <section>\n            <h2>产品方案</h2>\n            <div class=\"plans\">\n                <div class=\"plan-card\">\n                    <h3>基础版</h3>\n                    <p class=\"price\">¥15/月 | 按年付仅需 ¥150/年</p>\n                    <ul class=\"features-list\">\n                        <li>每月 100GB 极速流量</li>\n                        <li>支持 3 台设备同时在线</li>\n                        <li>解锁基础流媒体</li>\n                        <li>普通线路节点池</li>\n                    </ul>\n                    \n                </div>\n                <div class=\"plan-card featured\">\n                    <h3>旗舰版</h3>\n                    <p class=\"price\">¥35/月 | 按年付仅需 ¥350/年</p>\n                    <ul class=\"features-list\">\n                        <li>每月 300GB 极速流量</li>\n                        <li>支持 5 台设备同时在线</li>\n                        <li>全节点原生流媒体解锁</li>\n                        <li>IPLC 专线游戏加速优化</li>\n                        <li>7x24 优先工单支持</li>\n                    </ul>\n                    \n                </div>\n                <div class=\"plan-card\">\n                    <h3>团队版</h3>\n                    <p class=\"price\">¥85/月 | 按年付仅需 ¥850/年</p>\n                    <ul class=\"features-list\">\n                        <li>每月 1000GB 极速流量</li>\n                        <li>支持 20 台设备同时在线</li>\n                        <li>VIP 专属高带宽节点</li>\n                        <li>支持企业定制路由</li>\n                        <li>专属客户经理服务</li>\n                    </ul>\n                    \n                </div>\n            </div>\n        </section>\n        \n        <section class=\"guide\">\n            <h2>使用指南</h2>\n            <ol>\n                <li>访问官网下载官方客户端</li>\n                <li>注册账号并选择适合的订阅方案</li>\n                <li>安装完成后选择可用节点并连接</li>\n                <li>享受高性能的加速服务</li>\n            </ol>\n            <a href=\"#download\">立即下载客户端</a>\n        </section>\n        \n        <section id=\"download\">\n            <h2>官方客户端下载</h2>\n            <p>立即访问官网下载GPT中转官方客户端，开启您的加速之旅。官方身份保障，专业节点支持，提供完整的技术文档和在线帮助。</p>\n            <p>点击上方立即下载按钮访问官方下载页面</p>\n        </section>\n        \n        <section>\n            <h2>使用场景</h2>\n            <ul>\n                <li>GPT 模型加速访问</li>\n                <li>流媒体解锁与高清观看</li>\n                <li>多设备家庭共享加速</li>\n                <li>企业网络优化与定制路由</li>\n                <li>游戏加速优化</li>\n            </ul>\n        </section>\n        \n        <section>\n            <h2>常见问题</h2>\n            <details>\n                <summary>什么是GPT中转？</summary>\n                <p>GPT中转是一款专业的AI中转代理服务，旨在帮助用户加速访问GPT等AI工具，提供高速稳定节点池，保障网络畅通。</p>\n            </details>\n            <details>\n                <summary>如何订阅GPT中转？</summary>\n                <p>只需选择适合的套餐，支付后即可获得订阅凭证，立即使用客户端连接节点。</p>\n            </details>\n            <details>\n                <summary>支持多少台设备同时在线？</summary>\n                <p>基础版支持3台，旗舰版支持5台，团队版支持20台，具体以方案为准。</p>\n            </details>\n            <details>\n                <summary>是否支持流媒体解锁？</summary>\n                <p>旗舰版及以上方案支持全节点原生流媒体解锁，基础版支持基础解锁，满足日常使用需求。</p>\n            </details>\n            <details>\n                <summary>如何获得技术支持？</summary>\n                <p>我们提供7x24在线工单支持，旗舰版以上用户可享受优先响应，快速解决问题。</p>\n            </details>\n            <details>\n                <summary>流量限制如何？</summary>\n                <p>每月流量有明确上限，超出后可续费或升级方案，确保持续稳定使用。</p>\n            </details>\n        </section>\n        \n        <footer>\n            <p>© 2024 GPT中转 版权所有 | 官网：https://gptzhuan.com</p>\n            <p>友情链接：<a href=\"#\">合作伙伴1</a> | <a href=\"#\">合作伙伴2</a> | <a href=\"#\">合作伙伴3</a></p>\n            <p>网站地图：<a href=\"#sitemap\">查看</a></p>\n            <div class=\"sitemap\" id=\"sitemap\">\n                <h3>网站地图</h3>\n                <ul>\n                    <li><a href=\"#\">首页</a></li>\n                    <li><a href=\"#\">产品方案</a></li>\n                    <li><a href=\"#\">使用指南</a></li>\n                    <li><a href=\"#\">官方客户端下载</a></li>\n                    <li><a href=\"#\">常见问题</a></li>\n                </ul>\n            </div>\n        </footer>\n    <section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main>\n\n",
+          "hash": "ed8cee5a4f771353f791ca0553085acc47d0ed7712266443a8e0f6754b9ad7ea",
+          "seo": {
+            "title": "GPT中转 - 高速中转加速器 | 客户端下载",
+            "keywords": "GPT中转, 梯子网络, VPN加速器, 机场订阅, 客户端下载, GPT代理, 高速中转",
+            "description": "GPT中转提供优质的高速中转服务，解锁流媒体，加速AI访问。支持多设备，官方客户端下载入口，享受无缝体验。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "eventspot.cn",
+    "host": "p-d88f923060.eventspot.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "4d0d8e54dac945618941a42cf9f06bc383a66f607f96959d6e5062de1fc57663",
+    "sitemap.xml": "00d4f4ca459419db909f493f84c95bc88aad2f733f8d26f0e8364e1456d16ef6",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "5c9af6b875b752eeb92c4b4b02dea2ad2a88d446dcd7635664d864fe67124f91",
+    "robots.txt": "3b3a9d513238a20b760e999af88723d49e0567198aa6b57dd9489ac05a7e6786",
+    "efa97db2ec0afa17a0b6ba61ed2b95c0.txt": "fb49fc6668a2376cf34234c9bcf8c7ad61b491cc9fa1552d5307c0a69c421027"
+  },
+  "revision": "92071ee999c8aa99481d47a121e50da834c2f741abe0cd0179ac8ad71a946157"
+}
